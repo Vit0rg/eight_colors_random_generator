@@ -733,37 +733,38 @@ To trigger manually: **Actions → Generate Eight Colors → Run workflow**.
 
 
 
+
 ## Latest Palette
 
-![#806437](https://img.shields.io/badge/-%23806437?style=flat&logo=none) ![#C2326E](https://img.shields.io/badge/-%23C2326E?style=flat&logo=none) ![#71DB5B](https://img.shields.io/badge/-%2371DB5B?style=flat&logo=none) ![#3DDBCE](https://img.shields.io/badge/-%233DDBCE?style=flat&logo=none) ![#EF08FB](https://img.shields.io/badge/-%23EF08FB?style=flat&logo=none) ![#D175A1](https://img.shields.io/badge/-%23D175A1?style=flat&logo=none) ![#667C21](https://img.shields.io/badge/-%23667C21?style=flat&logo=none) ![#C81264](https://img.shields.io/badge/-%23C81264?style=flat&logo=none)
+![#B76347](https://img.shields.io/badge/-%23B76347?style=flat&logo=none) ![#90DF1A](https://img.shields.io/badge/-%2390DF1A?style=flat&logo=none) ![#6ECC09](https://img.shields.io/badge/-%236ECC09?style=flat&logo=none) ![#8DDE02](https://img.shields.io/badge/-%238DDE02?style=flat&logo=none) ![#DD82AC](https://img.shields.io/badge/-%23DD82AC?style=flat&logo=none) ![#BEE862](https://img.shields.io/badge/-%23BEE862?style=flat&logo=none) ![#87241B](https://img.shields.io/badge/-%2387241B?style=flat&logo=none) ![#E9CC6C](https://img.shields.io/badge/-%23E9CC6C?style=flat&logo=none)
 
 ```
 =====================================================================
-  Eight Colors - 2026-12-04 22:53:49
+  Eight Colors - 2026-12-05 05:17:23
 =====================================================================
 
 |Num|        HSL         |        RGB         |   Hex   |ANSI|
 +-----+----------------------+----------------------+-----------+------+
-| 1 | hsl(37, 40%, 36%)  | rgb(128, 100, 55)  | #806437 |137 |
-| 2 | hsl(335, 59%, 48%) | rgb(194, 50, 110)  | #C2326E |168 |
-| 3 | hsl(110, 64%, 61%) | rgb(113, 219, 91)  | #71DB5B |114 |
-| 4 | hsl(175, 69%, 55%) | rgb(61, 219, 206)  | #3DDBCE | 80 |
-| 5 | hsl(297, 97%, 51%) |  rgb(239, 8, 251)  | #EF08FB |201 |
-| 6 | hsl(331, 50%, 64%) | rgb(209, 117, 161) | #D175A1 |175 |
-| 7 | hsl(75, 58%, 31%)  | rgb(102, 124, 33)  | #667C21 |101 |
-| 8 | hsl(333, 83%, 43%) | rgb(200, 18, 100)  | #C81264 |162 |
+| 1 | hsl(15, 44%, 50%)  |  rgb(183, 99, 71)  | #B76347 |173 |
+| 2 | hsl(84, 79%, 49%)  | rgb(144, 223, 26)  | #90DF1A |149 |
+| 3 | hsl(89, 91%, 42%)  |  rgb(110, 204, 9)  | #6ECC09 |112 |
+| 4 | hsl(82, 98%, 44%)  |  rgb(141, 222, 2)  | #8DDE02 |148 |
+| 5 | hsl(332, 58%, 69%) | rgb(221, 130, 172) | #DD82AC |181 |
+| 6 | hsl(79, 75%, 65%)  | rgb(190, 232, 98)  | #BEE862 |192 |
+| 7 |  hsl(5, 66%, 32%)  |  rgb(135, 36, 27)  | #87241B |131 |
+| 8 | hsl(46, 74%, 67%)  | rgb(233, 204, 108) | #E9CC6C |222 |
 +-----+----------------------+----------------------+-----------+------+
 
 CSV Format (HSL, RGB, ANSI):
 HSL,RGB,ANSI
-hsl(37, 40%, 36%),rgb(128, 100, 55),137
-hsl(335, 59%, 48%),rgb(194, 50, 110),168
-hsl(110, 64%, 61%),rgb(113, 219, 91),114
-hsl(175, 69%, 55%),rgb(61, 219, 206),80
-hsl(297, 97%, 51%),rgb(239, 8, 251),201
-hsl(331, 50%, 64%),rgb(209, 117, 161),175
-hsl(75, 58%, 31%),rgb(102, 124, 33),101
-hsl(333, 83%, 43%),rgb(200, 18, 100),162
+hsl(15, 44%, 50%),rgb(183, 99, 71),173
+hsl(84, 79%, 49%),rgb(144, 223, 26),149
+hsl(89, 91%, 42%),rgb(110, 204, 9),112
+hsl(82, 98%, 44%),rgb(141, 222, 2),148
+hsl(332, 58%, 69%),rgb(221, 130, 172),181
+hsl(79, 75%, 65%),rgb(190, 232, 98),192
+hsl(5, 66%, 32%),rgb(135, 36, 27),131
+hsl(46, 74%, 67%),rgb(233, 204, 108),222
 
-Generated: 2026-12-04 22:53:49
+Generated: 2026-12-05 05:17:23
 ```
